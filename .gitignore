@@ -1,0 +1,14 @@
+target/
+.mvn/timing.properties
+!.mvn/wrapper/maven-wrapper.jar
+*.jar
+*.war
+*.log
+.env
+.env.*
+!.env.example
+.idea/
+*.iml
+.vscode/
+.DS_Store
+Thumbs.db
